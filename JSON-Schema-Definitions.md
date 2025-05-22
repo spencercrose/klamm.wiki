@@ -5,7 +5,7 @@ Reference: [JSON Schema Specification](https://json-schema.org/specification)
 ```
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "$id": "http://klamm.social.gov.bc.ca/forms-schema.json",
+    "$id": "https://klamm.social.gov.bc.ca/forms-schema.json",
     "title": "Forms Build Template",
     "description": "Schema for importing form definitions into the Kiln form builder.",
     "type": "object",
