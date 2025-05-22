@@ -1,4 +1,4 @@
-# Schema Specification
+# Forms Schema Specification
 
 Reference: [JSON Schema Specification](https://json-schema.org/specification)
 
