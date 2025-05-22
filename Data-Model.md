@@ -2,7 +2,7 @@
 
 This document outlines the various Klamm data components related to forms, business rules, integrations, error handling, styling, organizational structure, and core system utilities. The listed models correspond to the tables described in each section.
 
-## Models
+## Data Catalogue Models
 
 ### Forms and Data Capture
 
@@ -80,6 +80,8 @@ This document outlines the various Klamm data components related to forms, busin
     * `icm_error_messages` and `mis_integration_errors` store specific error messages, business rules, and proposed fixes.
     * `icm_system_messages` (Model: `SystemMessage`) provides system-level messages.
 
+## Shared Models
+
 ### Imports and Exports
 
 * `imports` and `exports` manage data import and export processes, tracking file names, paths, processed rows, and status.
@@ -93,7 +95,7 @@ This document outlines the various Klamm data components related to forms, busin
 
 * `ministries` (Model: `Ministry`), `business_areas` (Model: `BusinessArea`), `contacts` (Model: `Contact`) establish the organizational structure and contacts within the system.
 
-### Core System and Utility Tables
+## Core System and Utilities Models
 
 * **Logging and Auditing**:
     * `activity_log` tracks system activities and changes, including details about the actor and affected subjects.
