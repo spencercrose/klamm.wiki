@@ -1,3 +1,5 @@
+# Current Simplified ERD
+
 ```mermaid
 
 erDiagram
@@ -87,3 +89,5 @@ erDiagram
         varchar mask
     }
 ```
+
+# Refactored ERD
