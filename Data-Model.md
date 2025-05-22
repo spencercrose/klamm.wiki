@@ -37,6 +37,10 @@ This document outlines the various Klamm data components related to forms, busin
     * `form_links` (Model: `FormLink`)
     * `form_software_source` (Model: `FormSoftwareSource`)
     * `form_workbench_path` (Model: `FormWorkbenchPath`)
+    * Model: `SelectOptionInstance`
+    * Model: `SelectOptions`
+    * Model: `ValueType`
+    * Model: `Xml`
 
 ### Business Rules Engine (BRE)
 
@@ -98,15 +102,8 @@ This document outlines the various Klamm data components related to forms, busin
 * **Migrations**:
     * The `migrations` table tracks database schema changes over time.
 * **Notifications**:
-    * The `notifications` table (Model: `Notification`) stores system notifications for users.
+    * The `notifications` table (Model: `Notification`) stores system notifications for users. Possibly related: `PopularPageSystemMessage`
 * **Authentication and Authorization**:
-    * `password_reset_tokens` (Model: `PasswordResetToken`), `personal_access_tokens` (Model: `PersonalAccessToken`), `permissions` (Model: `Permission`), `roles` (Model: `Role`), `model_has_permissions` (implied pivot), `model_has_roles` (implied pivot), and `users` (Model: `User`) are standard tables for user management, authentication, and role-based access control.
+    * `password_reset_tokens` (Model: `PasswordResetToken`), `personal_access_tokens` (Model: `PersonalAccessToken`), `permissions` (Model: `Permission`), `roles` (Model: `Role`), `model_has_permissions` (implied pivot), `model_has_roles` (implied pivot), and `users` (Model: `User`) are standard tables for user management, authentication, and role-based access control.  defines Klamm user roles. Possibly related: `UserType`
 * **Sessions**:
     * The `sessions` table (Model: `Session`) manages user session data.
-* **Other Common Models**:
-    * `PopularPageSystemMessage`
-    * `SelectOptionInstance`
-    * `SelectOptions`
-    * `UserType`
-    * `ValueType`
-    * `Xml`
