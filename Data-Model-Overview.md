@@ -4,7 +4,7 @@ This document outlines the various Klamm data components related to forms, busin
 
 ## Data Catalogue Models
 
-### Forms and Data Capture
+### Forms and Form Bindings
 
 * **Forms and Versions**:
     * `forms` (Model: `Form`) stores general form information such as ID, title, purpose, and associated ministry.
