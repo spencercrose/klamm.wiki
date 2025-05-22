@@ -64,7 +64,7 @@ This document outlines the various Klamm data components related to forms, busin
 * **Tags**:
     * `boundary_system_tags` (Model: `BoundarySystemTag`) and `boundary_system_interface_tag` (implied as a pivot table, not a direct model but managing relationships between `BoundarySystemInterface` and `BoundarySystemTag` instances) allow for tagging interfaces.
 * **Generic Integrations**:
-    * `integrations` (Model: `Integration`), `momus_r_s` (Model: `MomusR`), and `lookups` (Model: `Lookup`) appear to support more general integration definitions and lookup data.
+    * `integrations` (Model: `Integration`), `momus_r_s` (Model: `MomusR`), and `lookups` (Model: `Lookup`) to support more general integration definitions and lookup data.
 * **ICM (CRM/CDW Integration)**:
     * `icm_cdw_fields` (Model: `ICMCDWField`) seems to link to a Customer Data Warehouse (CDW) or CRM system, defining fields within that system.
     * `bre_field_icm_cdw_field` (implied as a pivot table, not a direct model but managing relationships between `BREField` and `ICMCDWField` instances) links BRE fields to these ICM/CDW fields.
