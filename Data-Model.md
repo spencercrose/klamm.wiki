@@ -1,6 +1,8 @@
-## Klamm Data Model
+## Overview
 
-This document outlines the Klamm Data Model, detailing various components related to forms, business rules, integrations, error handling, styling, organizational structure, and core system utilities. The listed models correspond to the tables described in each section.
+This document outlines the various Klamm data components related to forms, business rules, integrations, error handling, styling, organizational structure, and core system utilities. The listed models correspond to the tables described in each section.
+
+## Models
 
 ### Forms and Data Capture
 
