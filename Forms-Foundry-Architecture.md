@@ -9,24 +9,26 @@ graph TD
         TemplateRepository["Template Repository"]
         TemplateRepoPatroniCluster["Template Database"]
         CommunicationLayer["Proxy"]
-        Kiln["Kiln Presenter"]
+        Kiln["Forms Presenter"]
+        Klamm["Forms Builder"]
     end
 
     ICM["ICM (Integrated Case Management)"]
 
     %% Connections
-    Keycloak -- Auth --> TemplateRepository
-    Keycloak -- Auth --> Kiln
-    Keycloak -- Auth --> CommunicationLayer
+    Keycloak <-- Auth --> TemplateRepository
+    Keycloak <-- Auth --> Kiln
+    Keycloak <-- Auth --> CommunicationLayer
 
-    TemplateRepository -- JSON --> TemplateRepoPatroniCluster
-    TemplateRepoPatroniCluster -- JSON --> TemplateRepository
+    TemplateRepository <-- JSON Templates --> TemplateRepoPatroniCluster
 
     TemplateRepository -- JSON Templates --> CommunicationLayer
-    CommunicationLayer <-- Form Data --> ICM
+    CommunicationLayer <-- Binding --> ICM
     CommunicationLayer <-- Form Data --> Kiln
 
     Kiln -- Renders Forms From --> TemplateRepository
     Kiln <-- Form Data --> CommunicationLayer
+
+    Klamm --> TemplateRepository
 
 ```
