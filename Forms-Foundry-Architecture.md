@@ -9,8 +9,8 @@ graph TD
         TemplateRepository["Template Repository"]
         TemplateRepoPatroniCluster["Template Database"]
         CommunicationLayer["Proxy"]
-        Kiln["Forms Presenter"]
-        Klamm["Forms Builder"]
+        Kiln["Kiln Forms Presenter"]
+        Klamm["Klamm Forms Builder"]
     end
 
     ICM["ICM (Integrated Case Management)"]
