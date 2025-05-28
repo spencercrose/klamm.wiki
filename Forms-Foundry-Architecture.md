@@ -6,28 +6,27 @@ graph TD
     end
 
     subgraph FormFoundry System
-        TemplateRepository["Template Repository (Node.js/Express & React)"]
-        TemplateRepoPatroniCluster["Template Repo Patroni Cluster (PostgreSQL HA)"]
-        CommunicationLayer["Communication Layer (Node.js Service)"]
-        Kiln["Kiln (React/Carbon Front-end)"]
+        TemplateRepository["Template Repository"]
+        TemplateRepoPatroniCluster["Template Database"]
+        CommunicationLayer["Proxy"]
+        Kiln["Kiln Presenter"]
     end
 
     ICM["ICM (Integrated Case Management)"]
 
     %% Connections
-    Keycloak -- User Auth & API Protection --> TemplateRepository
-    Keycloak -- User Auth --> Kiln
-    Keycloak -- API Protection (JWT) --> CommunicationLayer
+    Keycloak -- Auth --> TemplateRepository
+    Keycloak -- Auth --> Kiln
+    Keycloak -- Auth --> CommunicationLayer
 
-    TemplateRepository -- Stores & Manages --> TemplateRepoPatroniCluster
-    TemplateRepoPatroniCluster -- Provides Data For --> TemplateRepository
+    TemplateRepository -- JSON --> TemplateRepoPatroniCluster
+    TemplateRepoPatroniCluster -- JSON --> TemplateRepository
 
-    TemplateRepository -- Provides JSON Templates --> CommunicationLayer
-    CommunicationLayer -- Fetches & Populates Data --> ICM
-    ICM -- Provides Data To --> CommunicationLayer
-    CommunicationLayer -- Provides Data & Orchestration --> Kiln
+    TemplateRepository -- JSON Templates --> CommunicationLayer
+    CommunicationLayer <-- Form Data --> ICM
+    CommunicationLayer <-- Form Data --> Kiln
 
     Kiln -- Renders Forms From --> TemplateRepository
-    Kiln -- Interacts With --> CommunicationLayer
+    Kiln <-- Form Data --> CommunicationLayer
 
 ```
