@@ -29,6 +29,6 @@ graph TD
     Kiln -- Renders Forms From --> TemplateRepository
     Kiln <-- Form Data --> CommunicationLayer
 
-    Klamm --> TemplateRepository
+    Klamm -- Import Templates --> Kiln
 
 ```
