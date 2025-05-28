@@ -6,7 +6,7 @@ graph TD
     end
 
     subgraph Klamm
-        Klamm["Forms Builder"]
+        KlammTool["Forms Builder"]
     end
 
     subgraph FormFoundry System
@@ -32,6 +32,6 @@ graph TD
     Kiln -- Renders Forms From --> TemplateRepository
     Kiln <-- Form Data --> CommunicationLayer
 
-    Klamm -- Import Templates --> Kiln
+    KlammTool -- Import Templates --> Kiln
 
 ```
