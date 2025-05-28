@@ -11,7 +11,7 @@ graph TD
     I --> J[Kiln];
 
     %% Descriptions (optional, but helpful for clarity)
-    classDef process fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef process fill:#222,stroke:#333,stroke-width:2px;
     class B,D,F,H process;
 
 ```
