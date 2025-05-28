@@ -5,12 +5,15 @@ graph TD
         Keycloak["Keycloak (SSO)"]
     end
 
+    subgraph Klamm
+        Klamm["Forms Builder"]
+    end
+
     subgraph FormFoundry System
         TemplateRepository["Template Repository"]
         TemplateRepoPatroniCluster["Template Database"]
         CommunicationLayer["Proxy"]
         Kiln["Kiln Forms Presenter"]
-        Klamm["Klamm Forms Builder"]
     end
 
     ICM["ICM (Integrated Case Management)"]
